@@ -1,9 +1,5 @@
 ![Xive · Android 与 Web 界面开发](./assets/xive.svg)
 
-<p align="center">
-  <img src="./assets/xive-logo.svg" width="144" alt="Xive 黑白标志">
-</p>
-
 你好，我是 **Xive**。我喜欢把声音做成看得见的交互。手机上，唤醒语音助手时，灵动岛会展开成一颗光球。在博客里，黑胶唱片旁的频谱会跟着音乐跳动。
 
 ### [OriginOS 5 · AI 光球](https://github.com/zsdrssbndd/OriginOS5-AppleAI-Orb)
