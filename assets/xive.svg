@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276">
+  <title>Xive — Android &amp; Web</title>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="276" rx="30"/></clipPath>
+    <radialGradient id="night" cx="76%" cy="54%" r="55%" gradientTransform="translate(0 -0.54) scale(1 2)">
+      <stop stop-color="#283962"/><stop offset=".48" stop-color="#13182d"/><stop offset="1" stop-color="#0a0c14"/>
+    </radialGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#5875fd" stop-opacity="0"/><stop offset=".28" stop-color="#7189ff"/>
+      <stop offset=".5" stop-color="#85f6ff"/><stop offset=".65" stop-color="#c5a2ff"/><stop offset=".85" stop-color="#ff90cd"/><stop offset="1" stop-color="#ffccf6"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".43" cy=".42" r=".59">
+      <stop stop-color="#091329"/><stop offset=".56" stop-color="#18294d"/><stop offset=".78" stop-color="#40467d"/>
+      <stop offset=".92" stop-color="#7975be"/><stop offset=".97" stop-color="#c1cfff"/><stop offset="1" stop-color="#494778"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".35" y2="1">
+      <stop stop-color="white"/><stop offset=".24" stop-color="#8b9fff"/><stop offset=".57" stop-color="#776cdb"/><stop offset=".84" stop-color="#ffc2e8"/><stop offset="1" stop-color="#fafcff"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".8" y2=".5">
+      <stop stop-color="#3066ff"/><stop offset=".44" stop-color="#78faff"/><stop offset=".81" stop-color="#5187ff"/><stop offset="1" stop-color="#2f38d7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="1" y1="1" x2=".13" y2=".35">
+      <stop stop-color="#ff6fa2"/><stop offset=".4" stop-color="#ffbae2"/><stop offset=".7" stop-color="#ae63ff"/><stop offset="1" stop-color="#794ffd" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="13"/></filter>
+    <path id="a" d="M-94 29Q-94 -56 -33 -30C8 -10 32 49 86 12C45 73 -2 10 -43 -7Q-81 -25 -94 29Z" fill="url(#blue)"/>
+    <path id="b" d="M94 -29Q96 54 36 31C-6 12 -31 -52 -87 -14C-42 -74 5 -9 44 7Q84 28 94 -29Z" fill="url(#rose)"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="276" fill="url(#night)"/>
+    <g fill="none" stroke="url(#spectrum)" stroke-width="1.35" opacity=".42">
+    <path d="M445 126 C620 173 654 -22 775 98 S927 286 1020 173 S1156 -16 1240 78"/>
+    <path d="M445 128 C620 171 654 -16 775 101 S927 281 1020 170 S1156 -10 1240 82"/>
+    <path d="M445 130 C620 169 654 -10 775 104 S927 276 1020 167 S1156 -4 1240 86"/>
+    <path d="M445 132 C620 167 654 -4 775 107 S927 271 1020 164 S1156 2 1240 90"/>
+    <path d="M445 134 C620 165 654 2 775 110 S927 266 1020 161 S1156 8 1240 94"/>
+    <path d="M445 136 C620 163 654 8 775 113 S927 261 1020 158 S1156 14 1240 98"/>
+    <path d="M445 138 C620 161 654 14 775 116 S927 256 1020 155 S1156 20 1240 102"/>
+    <path d="M445 140 C620 159 654 20 775 119 S927 251 1020 152 S1156 26 1240 106"/>
+    <path d="M445 142 C620 157 654 26 775 122 S927 246 1020 149 S1156 32 1240 110"/>
+    <path d="M445 144 C620 155 654 32 775 125 S927 241 1020 146 S1156 38 1240 114"/>
+    <path d="M445 146 C620 153 654 38 775 128 S927 236 1020 143 S1156 44 1240 118"/>
+    <path d="M445 148 C620 151 654 44 775 131 S927 231 1020 140 S1156 50 1240 122"/>
+    <path d="M445 150 C620 149 654 50 775 134 S927 226 1020 137 S1156 56 1240 126"/>
+    <path d="M445 152 C620 147 654 56 775 137 S927 221 1020 134 S1156 62 1240 130"/>
+    <path d="M445 154 C620 145 654 62 775 140 S927 216 1020 131 S1156 68 1240 134"/>
+    <path d="M445 156 C620 143 654 68 775 143 S927 211 1020 128 S1156 74 1240 138"/>
+    <path d="M445 158 C620 141 654 74 775 146 S927 206 1020 125 S1156 80 1240 142"/>
+    <path d="M445 160 C620 139 654 80 775 149 S927 201 1020 122 S1156 86 1240 146"/>
+    <path d="M445 162 C620 137 654 86 775 152 S927 196 1020 119 S1156 92 1240 150"/>
+    <path d="M445 164 C620 135 654 92 775 155 S927 191 1020 116 S1156 98 1240 154"/>
+    <path d="M445 166 C620 133 654 98 775 158 S927 186 1020 113 S1156 104 1240 158"/>
+    <path d="M445 168 C620 131 654 104 775 161 S927 181 1020 110 S1156 110 1240 162"/>
+    <path d="M445 170 C620 129 654 110 775 164 S927 176 1020 107 S1156 116 1240 166"/>
+    <path d="M445 172 C620 127 654 116 775 167 S927 171 1020 104 S1156 122 1240 170"/>
+    <path d="M445 174 C620 125 654 122 775 170 S927 166 1020 101 S1156 128 1240 174"/>
+    </g>
+    <g transform="translate(911 138)">
+      <circle r="110" fill="#6d83ff" opacity=".32" filter="url(#glow)"/>
+      <circle r="104" fill="url(#orb)" stroke="url(#edge)" stroke-width="2"/>
+      <g transform="rotate(-24)">
+        <g filter="url(#glow)"><use href="#a"/><use href="#b"/></g>
+        <use href="#a"/><use href="#b"/>
+        <path d="M-92 5C-60 -92 14 92 85 14M92 -5C60 92 -14 -92 -85 -14" fill="none" stroke="white" stroke-width="1.6" opacity=".77"/>
+      </g>
+      <path d="M-87 -33A93 93 0 0 1 51 -78Q-34 -113 -87 -33" fill="#effbff" opacity=".77"/>
+      <path d="M-48 82A95 95 0 0 0 89 33Q45 105 -48 82" fill="#ffeaff" opacity=".88"/>
+      <ellipse rx="165" ry="43" transform="rotate(-19)" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".55" stroke-dasharray="310 407" stroke-dashoffset="0"/>
+      <circle cx="156" cy="-54" r="4.5" fill="#fff1fc"/>
+    </g>
+    <g fill="none" stroke="#f5f8ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M80 77L158 162M158 77L80 162M197 77V162M235 77L274 162L313 77M421 77H353V162H421M353 119H411"/>
+    </g>
+    <text x="77" y="218" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="500" letter-spacing="5.4" fill="#bcc9e8">ANDROID  /  WEB</text>
+  </g>
+</svg>
