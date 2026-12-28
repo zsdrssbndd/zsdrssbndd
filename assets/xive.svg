@@ -2,82 +2,181 @@
   <title>Xive — Android &amp; Web</title>
   <defs>
     <clipPath id="frame"><rect width="1200" height="276" rx="30"/></clipPath>
-    <radialGradient id="night" cx="76%" cy="54%" r="55%" gradientTransform="translate(0 -0.54) scale(1 2)">
-      <stop stop-color="#283962"/><stop offset=".48" stop-color="#13182d"/><stop offset="1" stop-color="#0a0c14"/>
+    <clipPath id="orbClip"><circle cx="928" cy="138" r="103"/></clipPath>
+
+    <!-- Deep Celestial Night Glass Canvas -->
+    <linearGradient id="nightBase" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b0f1b"/>
+      <stop offset=".55" stop-color="#0f1526"/>
+      <stop offset="1" stop-color="#0a0d17"/>
+    </linearGradient>
+    <radialGradient id="nightAuraA" cx="77%" cy="48%" r="36%">
+      <stop stop-color="#3b64d6" stop-opacity=".42"/>
+      <stop offset=".52" stop-color="#222e66" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#0a0d17" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nightAuraB" cx="84%" cy="68%" r="26%">
+      <stop stop-color="#a855f7" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#ec4899" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#0a0d17" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="frameRim" x1="0" y1="0" x2=".35" y2="1">
       <stop stop-color="#ffffff" stop-opacity=".28"/>
-      <stop offset=".35" stop-color="#9cb5ff" stop-opacity=".14"/>
-      <stop offset=".75" stop-color="#c9a5ff" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset=".38" stop-color="#9cb5ff" stop-opacity=".15"/>
+      <stop offset=".75" stop-color="#c9a5ff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".20"/>
     </linearGradient>
-    <linearGradient id="spectrum">
-      <stop stop-color="#5875fd" stop-opacity="0"/><stop offset=".28" stop-color="#7189ff"/>
-      <stop offset=".5" stop-color="#85f6ff"/><stop offset=".65" stop-color="#c5a2ff"/><stop offset=".85" stop-color="#ff90cd"/><stop offset="1" stop-color="#ffccf6"/>
+
+    <!-- Gossamer Background Audio Spectrum Strands -->
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5875fd" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#6c8dff" stop-opacity=".75"/>
+      <stop offset=".48" stop-color="#7ef2ff" stop-opacity=".90"/>
+      <stop offset=".70" stop-color="#c39eff" stop-opacity=".85"/>
+      <stop offset=".88" stop-color="#ff8cc8" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#ffccf6" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="orb" cx=".43" cy=".42" r=".59">
-      <stop stop-color="#091329"/><stop offset=".56" stop-color="#18294d"/><stop offset=".78" stop-color="#40467d"/>
-      <stop offset=".92" stop-color="#7975be"/><stop offset=".97" stop-color="#c1cfff"/><stop offset="1" stop-color="#494778"/>
+
+    <!-- Midnight Sapphire Crystal Liquid Glass Sphere -->
+    <radialGradient id="glassBody" cx="44%" cy="36%" r="66%">
+      <stop stop-color="#172852" stop-opacity=".92"/>
+      <stop offset=".48" stop-color="#0e1938" stop-opacity=".96"/>
+      <stop offset=".78" stop-color="#222a5e" stop-opacity=".95"/>
+      <stop offset=".93" stop-color="#5d6ec2" stop-opacity=".90"/>
+      <stop offset=".98" stop-color="#c9dbff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#3e4782"/>
     </radialGradient>
-    <linearGradient id="edge" x2=".35" y2="1">
-      <stop stop-color="white"/><stop offset=".24" stop-color="#8b9fff"/><stop offset=".57" stop-color="#776cdb"/><stop offset=".84" stop-color="#ffc2e8"/><stop offset="1" stop-color="#fafcff"/>
+
+    <!-- Multi-Layered Volumetric Aurora Petals inside Sphere -->
+    <radialGradient id="petalCyan" cx="38%" cy="38%" r="60%">
+      <stop stop-color="#9bfaff"/>
+      <stop offset=".45" stop-color="#32c8ff" stop-opacity=".88"/>
+      <stop offset=".82" stop-color="#2858ff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#2858ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="petalCobalt" cx="35%" cy="64%" r="58%">
+      <stop stop-color="#4e7aff"/>
+      <stop offset=".52" stop-color="#2a44c8" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#4328a8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="petalIris" cx="55%" cy="48%" r="58%">
+      <stop stop-color="#dfc0ff"/>
+      <stop offset=".48" stop-color="#9666ff" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#5a2fd6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="petalSakura" cx="62%" cy="56%" r="58%">
+      <stop stop-color="#ffe1c4"/>
+      <stop offset=".36" stop-color="#ff7ec2" stop-opacity=".90"/>
+      <stop offset=".74" stop-color="#b85cf5" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="veilA" x1="0" y1="0" x2="1" y2=".75">
+      <stop stop-color="#8cf8ff" stop-opacity=".92"/>
+      <stop offset=".48" stop-color="#84a8ff" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#f2a2ff" stop-opacity=".82"/>
     </linearGradient>
-    <linearGradient id="blue" x2=".8" y2=".5">
-      <stop stop-color="#3066ff"/><stop offset=".44" stop-color="#78faff"/><stop offset=".81" stop-color="#5187ff"/><stop offset="1" stop-color="#2f38d7" stop-opacity="0"/>
+    <linearGradient id="veilB" x1="1" y1=".1" x2="0" y2=".9">
+      <stop stop-color="#ffdbb8" stop-opacity=".88"/>
+      <stop offset=".48" stop-color="#ff8ac7" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#6de2ff" stop-opacity=".78"/>
     </linearGradient>
-    <linearGradient id="rose" x1="1" y1="1" x2=".13" y2=".35">
-      <stop stop-color="#ff6fa2"/><stop offset=".4" stop-color="#ffbae2"/><stop offset=".7" stop-color="#ae63ff"/><stop offset="1" stop-color="#794ffd" stop-opacity="0"/>
+    <radialGradient id="pearlCore" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#ffffff" stop-opacity=".86"/>
+      <stop offset=".45" stop-color="#d8f5ff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft Natural Glass Dome Specular & Lower Caustic Pool -->
+    <radialGradient id="domeSheen" cx="38%" cy="20%" r="52%">
+      <stop stop-color="#ffffff" stop-opacity=".76"/>
+      <stop offset=".44" stop-color="#d4f4ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="causticPool" cx="54%" cy="85%" r="48%">
+      <stop stop-color="#ffffff" stop-opacity=".82"/>
+      <stop offset=".42" stop-color="#ffdcf7" stop-opacity=".44"/>
+      <stop offset=".75" stop-color="#9edcff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prismRim" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset=".26" stop-color="#82e5ff" stop-opacity=".88"/>
+      <stop offset=".56" stop-color="#c19cff" stop-opacity=".84"/>
+      <stop offset=".82" stop-color="#ffaad8" stop-opacity=".90"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".85"/>
     </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="13"/></filter>
-    <path id="a" d="M-94 29Q-94 -56 -33 -30C8 -10 32 49 86 12C45 73 -2 10 -43 -7Q-81 -25 -94 29Z" fill="url(#blue)"/>
-    <path id="b" d="M94 -29Q96 54 36 31C-6 12 -31 -52 -87 -14C-42 -74 5 -9 44 7Q84 28 94 -29Z" fill="url(#rose)"/>
+
+    <filter id="b24" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="b14" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="b8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="b4" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
+
   <g clip-path="url(#frame)">
-    <rect width="1200" height="276" fill="url(#night)"/>
-    <g fill="none" stroke="url(#spectrum)" stroke-width="1.35" opacity=".42">
-      <path d="M445 126 C620 173 654 -22 775 98 S927 286 1020 173 S1156 -16 1240 78"/>
-      <path d="M445 128 C620 171 654 -16 775 101 S927 281 1020 170 S1156 -10 1240 82"/>
-      <path d="M445 130 C620 169 654 -10 775 104 S927 276 1020 167 S1156 -4 1240 86"/>
-      <path d="M445 132 C620 167 654 -4 775 107 S927 271 1020 164 S1156 2 1240 90"/>
-      <path d="M445 134 C620 165 654 2 775 110 S927 266 1020 161 S1156 8 1240 94"/>
-      <path d="M445 136 C620 163 654 8 775 113 S927 261 1020 158 S1156 14 1240 98"/>
-      <path d="M445 138 C620 161 654 14 775 116 S927 256 1020 155 S1156 20 1240 102"/>
-      <path d="M445 140 C620 159 654 20 775 119 S927 251 1020 152 S1156 26 1240 106"/>
-      <path d="M445 142 C620 157 654 26 775 122 S927 246 1020 149 S1156 32 1240 110"/>
-      <path d="M445 144 C620 155 654 32 775 125 S927 241 1020 146 S1156 38 1240 114"/>
-      <path d="M445 146 C620 153 654 38 775 128 S927 236 1020 143 S1156 44 1240 118"/>
-      <path d="M445 148 C620 151 654 44 775 131 S927 231 1020 140 S1156 50 1240 122"/>
-      <path d="M445 150 C620 149 654 50 775 134 S927 226 1020 137 S1156 56 1240 126"/>
-      <path d="M445 152 C620 147 654 56 775 137 S927 221 1020 134 S1156 62 1240 130"/>
-      <path d="M445 154 C620 145 654 62 775 140 S927 216 1020 131 S1156 68 1240 134"/>
-      <path d="M445 156 C620 143 654 68 775 143 S927 211 1020 128 S1156 74 1240 138"/>
-      <path d="M445 158 C620 141 654 74 775 146 S927 206 1020 125 S1156 80 1240 142"/>
-      <path d="M445 160 C620 139 654 80 775 149 S927 201 1020 122 S1156 86 1240 146"/>
-      <path d="M445 162 C620 137 654 86 775 152 S927 196 1020 119 S1156 92 1240 150"/>
-      <path d="M445 164 C620 135 654 92 775 155 S927 191 1020 116 S1156 98 1240 154"/>
-      <path d="M445 166 C620 133 654 98 775 158 S927 186 1020 113 S1156 104 1240 158"/>
-      <path d="M445 168 C620 131 654 104 775 161 S927 181 1020 110 S1156 110 1240 162"/>
-      <path d="M445 170 C620 129 654 110 775 164 S927 176 1020 107 S1156 116 1240 166"/>
-      <path d="M445 172 C620 127 654 116 775 167 S927 171 1020 104 S1156 122 1240 170"/>
-      <path d="M445 174 C620 125 654 122 775 170 S927 166 1020 101 S1156 128 1240 174"/>
+    <rect width="1200" height="276" fill="url(#nightBase)"/>
+    <rect width="1200" height="276" fill="url(#nightAuraA)"/>
+    <rect width="1200" height="276" fill="url(#nightAuraB)"/>
+
+    <!-- Refined Gossamer Spectrum Strands -->
+    <g fill="none" stroke="url(#waveGrad)" stroke-width=".95" opacity=".30">
+      <path d="M430 132 C595 168 655 18 785 110 S942 252 1038 164 S1148 36 1218 104"/>
+      <path d="M430 134 C595 165 655 28 785 114 S942 245 1038 160 S1148 45 1218 109"/>
+      <path d="M430 136 C595 162 655 38 785 118 S942 238 1038 156 S1148 54 1218 114"/>
+      <path d="M430 138 C595 159 655 48 785 122 S942 231 1038 152 S1148 63 1218 119"/>
+      <path d="M430 140 C595 156 655 58 785 126 S942 224 1038 148 S1148 72 1218 124"/>
+      <path d="M430 142 C595 153 655 68 785 130 S942 217 1038 144 S1148 81 1218 129"/>
+      <path d="M430 144 C595 150 655 78 785 134 S942 210 1038 140 S1148 90 1218 134"/>
+      <path d="M430 146 C595 147 655 88 785 138 S942 203 1038 136 S1148 99 1218 139"/>
+      <path d="M430 148 C595 144 655 98 785 142 S942 196 1038 132 S1148 108 1218 144"/>
+      <path d="M430 150 C595 141 655 108 785 146 S942 189 1038 128 S1148 117 1218 149"/>
+      <path d="M430 152 C595 138 655 118 785 150 S942 182 1038 124 S1148 126 1218 154"/>
+      <path d="M430 154 C595 135 655 128 785 154 S942 175 1038 120 S1148 135 1218 159"/>
     </g>
-    <g transform="translate(911 138)">
-      <circle r="110" fill="#6d83ff" opacity=".32" filter="url(#glow)"/>
-      <circle r="104" fill="url(#orb)" stroke="url(#edge)" stroke-width="2"/>
-      <g transform="rotate(-24)">
-        <g filter="url(#glow)"><use href="#a"/><use href="#b"/></g>
-        <use href="#a"/><use href="#b"/>
-        <path d="M-92 5C-60 -92 14 92 85 14M92 -5C60 92 -14 -92 -85 -14" fill="none" stroke="white" stroke-width="1.6" opacity=".77"/>
+
+    <!-- Flagship Dark-Mode Apple Liquid Glass Crystal Sphere -->
+    <g>
+      <!-- Ambient Celestial Halo -->
+      <circle cx="928" cy="138" r="112" fill="#5e7eff" opacity=".28" filter="url(#b24)"/>
+      <ellipse cx="956" cy="162" rx="84" ry="66" fill="#d472ff" opacity=".20" filter="url(#b24)"/>
+
+      <!-- Translucent Deep Sapphire Sphere Base -->
+      <circle cx="928" cy="138" r="103.5" fill="url(#glassBody)"/>
+
+      <!-- Layered Volumetric Optical Aurora & Liquid Silk inside Clip -->
+      <g clip-path="url(#orbClip)">
+        <ellipse cx="884" cy="108" rx="86" ry="72" fill="url(#petalCyan)" opacity=".82" filter="url(#b14)"/>
+        <ellipse cx="884" cy="178" rx="78" ry="62" fill="url(#petalCobalt)" opacity=".72" filter="url(#b14)"/>
+        <ellipse cx="964" cy="118" rx="80" ry="78" fill="url(#petalIris)" opacity=".82" filter="url(#b14)"/>
+        <ellipse cx="972" cy="172" rx="84" ry="66" fill="url(#petalSakura)" opacity=".84" filter="url(#b14)"/>
+
+        <!-- Flowing Volumetric Optical Silk Veils -->
+        <path d="M812 152 C854 78, 932 82, 978 134 C1002 162, 1024 150, 1044 118 C1022 188, 948 206, 896 168 C858 140, 834 170, 812 152 Z" fill="url(#veilA)" opacity=".64" filter="url(#b8)"/>
+        <path d="M816 112 C874 186, 958 192, 1036 108 C1006 68, 940 106, 902 134 C868 158, 840 134, 816 112 Z" fill="url(#veilB)" opacity=".60" filter="url(#b8)"/>
+
+        <!-- Living Pearl Light Core -->
+        <ellipse cx="924" cy="134" rx="52" ry="40" fill="url(#pearlCore)" filter="url(#b8)"/>
+
+        <!-- Gossamer Internal Refractive Filaments -->
+        <path d="M836 138 C878 86, 956 190, 1018 124" fill="none" stroke="#ffffff" stroke-opacity=".82" stroke-width="1.9" filter="url(#b4)"/>
+        <path d="M844 156 C902 192, 962 88, 1014 148" fill="none" stroke="#c8f6ff" stroke-opacity=".70" stroke-width="1.4" filter="url(#b4)"/>
+
+        <!-- Inner Fresnel Glass Thickness Ring -->
+        <circle cx="928" cy="138" r="100" fill="none" stroke="#bfd6ff" stroke-opacity=".32" stroke-width="6" filter="url(#b4)"/>
+
+        <!-- Diffused Top Glass Dome Reflection & Lower Caustic Bounce Pool -->
+        <ellipse cx="906" cy="80" rx="70" ry="40" fill="url(#domeSheen)" filter="url(#b4)"/>
+        <ellipse cx="936" cy="208" rx="64" ry="30" fill="url(#causticPool)" filter="url(#b4)"/>
       </g>
-      <path d="M-87 -33A93 93 0 0 1 51 -78Q-34 -113 -87 -33" fill="#effbff" opacity=".77"/>
-      <path d="M-48 82A95 95 0 0 0 89 33Q45 105 -48 82" fill="#ffeaff" opacity=".88"/>
-      <ellipse rx="165" ry="43" transform="rotate(-19)" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".55" stroke-dasharray="310 407" stroke-dashoffset="0"/>
-      <circle cx="156" cy="-54" r="4.5" fill="#fff1fc"/>
+
+      <!-- Whisper-Thin 1.15px Prismatic Crystal Dispersion Edge -->
+      <circle cx="928" cy="138" r="103.5" fill="none" stroke="url(#prismRim)" stroke-width="1.15" opacity=".84"/>
     </g>
-    <g fill="none" stroke="#f5f8ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M80 77L158 162M158 77L80 162M197 77V162M235 77L274 162L313 77M421 77H353V162H421M353 119H411"/>
+
+    <!-- Left: Razor-Sharp Pure White Xive Emblem + Subtitle -->
+    <g transform="translate(88 46) scale(0.20) translate(-188 -315)">
+      <path fill="#f5f8ff" fill-rule="evenodd" d="M360 315 L503 315 L640 484 L777 315 L920 315 L712 572 L805 686 L928 584 L1092 584 L874 769 L1027 956 L883 956 L789 843 L640 965 L491 843 L397 956 L253 956 L406 769 L188 584 L352 584 L475 686 L568 572 Z M640 661 L719 758 L640 823 L561 758 Z"/>
     </g>
-    <text x="77" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="500" letter-spacing="5.2" fill="#bcc9e8">ANDROID  /  WEB</text>
+    <text x="178.4" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="18.5" font-weight="500" letter-spacing="5.2" fill="#bcc9e8">ANDROID  /  WEB</text>
   </g>
-  <rect x="1" y="1" width="1198" height="274" rx="29" fill="none" stroke="url(#frameRim)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="274" rx="29" fill="none" stroke="url(#frameRim)" stroke-width="1.4"/>
 </svg>
