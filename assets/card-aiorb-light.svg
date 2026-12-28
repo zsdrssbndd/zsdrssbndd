@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-label="OriginOS 5 · AI 光球">
-  <title>OriginOS 5 · AI 光球</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-label="OriginOS 5 · Apple AI 灵动岛">
+  <title>OriginOS 5 · Apple AI 灵动岛</title>
   <defs>
     <clipPath id="cardClip"><rect width="896" height="176" rx="22"/></clipPath>
+    <clipPath id="stageClip"><rect width="198" height="140" rx="16"/></clipPath>
+    <clipPath id="orbClip"><circle cx="99" cy="63" r="26.5"/></clipPath>
+
+    <!-- Card Surface -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#ffffff"/>
       <stop offset=".55" stop-color="#faf8ff"/>
       <stop offset="1" stop-color="#f4f2fe"/>
     </linearGradient>
-    <radialGradient id="ambient" cx="14%" cy="54%" r="36%">
-      <stop stop-color="#cbb2ff" stop-opacity=".34"/>
-      <stop offset=".55" stop-color="#ffc9e6" stop-opacity=".20"/>
+    <radialGradient id="ambient" cx="14%" cy="50%" r="38%">
+      <stop stop-color="#cbb2ff" stop-opacity=".32"/>
+      <stop offset=".50" stop-color="#bae6fd" stop-opacity=".22"/>
+      <stop offset=".80" stop-color="#ffd4eb" stop-opacity=".16"/>
       <stop offset="1" stop-color="#faf8ff" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="rim" x1="0" y1="0" x2=".3" y2="1">
@@ -17,88 +22,197 @@
       <stop offset=".5" stop-color="#dcd5ec"/>
       <stop offset="1" stop-color="#cfc8e8"/>
     </linearGradient>
-    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f2eeff"/>
-      <stop offset="1" stop-color="#ece7fb"/>
+
+    <!-- Miniature Phone Top UI Stage (Bright Porcelain Ice Sky) -->
+    <linearGradient id="stageBg" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#f5f8ff"/>
+      <stop offset=".55" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#f3eefc"/>
     </linearGradient>
-    <linearGradient id="islandRim" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#2bb8f0"/>
-      <stop offset=".48" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#ec4899"/>
-    </linearGradient>
-    <radialGradient id="miniOrb" cx=".40" cy=".36" r=".62">
-      <stop stop-color="#ffffff" stop-opacity=".95"/>
-      <stop offset=".50" stop-color="#eaf1ff" stop-opacity=".92"/>
-      <stop offset=".80" stop-color="#c8d4fa" stop-opacity=".90"/>
-      <stop offset=".95" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#a2aee2"/>
+    <radialGradient id="wallpaperGlowA" cx="44%" cy="30%" r="58%">
+      <stop stop-color="#b8dcff" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#d7c9ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#eef2ff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="orbEdge" x1="0" y1="0" x2=".4" y2="1">
+    <radialGradient id="wallpaperGlowB" cx="68%" cy="70%" r="48%">
+      <stop stop-color="#ffd0ea" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#f3eefc" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Restrained 1px Apple Intelligence Dynamic Island Rim -->
+    <linearGradient id="islandRim" x1="0" y1="0" x2="1" y2=".35">
+      <stop stop-color="#32c5f4"/>
+      <stop offset=".38" stop-color="#7c6cf6"/>
+      <stop offset=".72" stop-color="#c45ef0"/>
+      <stop offset="1" stop-color="#f46aa8"/>
+    </linearGradient>
+
+    <!-- Brand-New Light-Mode Translucent Crystal Optical Silk Sphere -->
+    <radialGradient id="sphereBase" cx="42%" cy="32%" r="64%">
+      <stop stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset=".46" stop-color="#f0f7ff" stop-opacity=".92"/>
+      <stop offset=".78" stop-color="#dbe6ff" stop-opacity=".86"/>
+      <stop offset=".94" stop-color="#c9d5fc" stop-opacity=".90"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </radialGradient>
+    <linearGradient id="sphereRim" x1="0" y1="0" x2=".6" y2="1">
       <stop stop-color="#ffffff"/>
-      <stop offset=".3" stop-color="#6b8eff"/>
-      <stop offset=".68" stop-color="#9e6af5"/>
-      <stop offset="1" stop-color="#f58ec7"/>
+      <stop offset=".28" stop-color="#60c8ff"/>
+      <stop offset=".62" stop-color="#a27ef8"/>
+      <stop offset=".88" stop-color="#f78bc6"/>
+      <stop offset="1" stop-color="#ffffff"/>
     </linearGradient>
-    <linearGradient id="causticA" x1="0" y1="0" x2="1" y2=".6">
-      <stop stop-color="#2860f5"/>
-      <stop offset=".48" stop-color="#35ccf5"/>
-      <stop offset="1" stop-color="#3f4ce0" stop-opacity="0"/>
+    <radialGradient id="silkCyan" cx="35%" cy="35%" r="65%">
+      <stop stop-color="#7ef2ff"/>
+      <stop offset=".48" stop-color="#3cb8ff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#4e78ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="silkViolet" cx="55%" cy="45%" r="60%">
+      <stop stop-color="#d4b3ff"/>
+      <stop offset=".48" stop-color="#9063f7" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#6e48e6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="silkRose" cx="62%" cy="55%" r="58%">
+      <stop stop-color="#ffd5b8"/>
+      <stop offset=".40" stop-color="#ff7ab8" stop-opacity=".82"/>
+      <stop offset=".78" stop-color="#b964f5" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkWaveA" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#52d6ff" stop-opacity=".82"/>
+      <stop offset=".5" stop-color="#7d9dff" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#d982ff" stop-opacity=".78"/>
     </linearGradient>
-    <linearGradient id="causticB" x1="1" y1="1" x2=".1" y2=".3">
-      <stop stop-color="#f04c8f"/>
-      <stop offset=".45" stop-color="#f796cc"/>
-      <stop offset=".75" stop-color="#8b52f5"/>
-      <stop offset="1" stop-color="#7045eb" stop-opacity="0"/>
+    <linearGradient id="silkWaveB" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffbe98" stop-opacity=".78"/>
+      <stop offset=".5" stop-color="#f779b7" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#4fd2f8" stop-opacity=".74"/>
     </linearGradient>
-    <filter id="orbShadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
-    <filter id="miniCausticGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+    <radialGradient id="topSpec" cx="42%" cy="18%" r="56%">
+      <stop stop-color="#ffffff" stop-opacity=".96"/>
+      <stop offset=".50" stop-color="#ffffff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomCaustic" cx="50%" cy="88%" r="48%">
+      <stop stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset=".48" stop-color="#fff0fc" stop-opacity=".60"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Bottom Frosted Liquid Glass Switcher -->
+    <linearGradient id="dockGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#f0f4ff" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="dockActive" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dff3ff"/>
+      <stop offset=".52" stop-color="#ebe2ff"/>
+      <stop offset="1" stop-color="#ffe5f3"/>
+    </linearGradient>
+
+    <filter id="blurSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6.5"/></filter>
+    <filter id="blurMed" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="blurTight" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8"/></filter>
   </defs>
+
   <g clip-path="url(#cardClip)">
     <rect width="896" height="176" fill="url(#bg)"/>
     <rect width="896" height="176" fill="url(#ambient)"/>
 
-    <!-- Left Artwork: Dynamic Island -> Liquid Glass AI Orb -->
+    <!-- Left Artwork: OriginOS 5 Top UI + Native Dynamic Island + 3D Apple Intelligence Silk Orb + Multi-Agent Dock -->
     <g transform="translate(20 18)">
-      <rect width="198" height="140" rx="16" fill="url(#stageBg)" stroke="#d6cef0" stroke-width="1"/>
+      <g clip-path="url(#stageClip)">
+        <rect width="198" height="140" fill="url(#stageBg)"/>
+        <rect width="198" height="140" fill="url(#wallpaperGlowA)"/>
+        <rect width="198" height="140" fill="url(#wallpaperGlowB)"/>
 
-      <!-- Dynamic Island with Prismatic Edge -->
-      <rect x="64" y="13" width="70" height="18" rx="9" fill="#141827" stroke="url(#islandRim)" stroke-width="1.5"/>
-      <circle cx="121" cy="22" r="3" fill="#232f52" stroke="#859ad6" stroke-opacity=".55" stroke-width=".8"/>
-      <rect x="73" y="20" width="22" height="4" rx="2" fill="url(#islandRim)" opacity=".85"/>
-
-      <!-- Liquid Glass Orb Centerpiece -->
-      <g transform="translate(99 78)">
-        <ellipse cx="2" cy="7" rx="35" ry="30" fill="#7c6fd6" opacity=".24" filter="url(#orbShadow)"/>
-        <ellipse rx="56" ry="15" transform="rotate(-17)" fill="none" stroke="url(#orbEdge)" stroke-width="1.25" opacity=".68" stroke-dasharray="105 140"/>
-        <circle r="33" fill="url(#miniOrb)" stroke="url(#orbEdge)" stroke-width="1.6"/>
-        <g transform="rotate(-24) scale(0.32)" opacity=".88">
-          <g filter="url(#miniCausticGlow)" opacity=".68">
-            <path d="M-94 29Q-94 -56 -33 -30C8 -10 32 49 86 12C45 73 -2 10 -43 -7Q-81 -25 -94 29Z" fill="url(#causticA)"/>
-            <path d="M94 -29Q96 54 36 31C-6 12 -31 -52 -87 -14C-42 -74 5 -9 44 7Q84 28 94 -29Z" fill="url(#causticB)"/>
-          </g>
-          <path d="M-94 29Q-94 -56 -33 -30C8 -10 32 49 86 12C45 73 -2 10 -43 -7Q-81 -25 -94 29Z" fill="url(#causticA)"/>
-          <path d="M94 -29Q96 54 36 31C-6 12 -31 -52 -87 -14C-42 -74 5 -9 44 7Q84 28 94 -29Z" fill="url(#causticB)"/>
-          <path d="M-92 5C-60 -92 14 92 85 14M92 -5C60 92 -14 -92 -85 -14" fill="none" stroke="#ffffff" stroke-width="2.6" opacity=".9"/>
+        <!-- Subtle Status Bar Micro-Hints -->
+        <text x="17" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8.5" font-weight="600" letter-spacing=".3" fill="#334155" fill-opacity=".68">9:41</text>
+        <g transform="translate(158 14.5)" fill="none" stroke="#334155" stroke-opacity=".55" stroke-linecap="round">
+          <line x1="0" y1="6.5" x2="0" y2="5" stroke-width="1.2"/>
+          <line x1="3" y1="6.5" x2="3" y2="3.5" stroke-width="1.2"/>
+          <line x1="6" y1="6.5" x2="6" y2="1.8" stroke-width="1.2"/>
+          <rect x="11" y="1.5" width="12.5" height="5.5" rx="1.8" stroke-width="1"/>
+          <rect x="12.5" y="2.8" width="8.5" height="2.9" rx=".9" fill="#334155" fill-opacity=".60" stroke="none"/>
         </g>
-        <path d="M-27 -10A29 29 0 0 1 16 -24Q-11 -35 -27 -10" fill="#ffffff" opacity=".88"/>
-        <path d="M-15 26A30 30 0 0 0 28 10Q14 33 -15 26" fill="#fff2fc" opacity=".85"/>
-        <circle cx="53" cy="-16" r="2.4" fill="#8b5cf6"/>
-      </g>
 
-      <!-- Multi-Agent Switch Dots -->
-      <g transform="translate(75 124)">
-        <circle cx="8" cy="0" r="3" fill="#3b82f6"/>
-        <circle cx="24" cy="0" r="3.4" fill="#8b5cf6" stroke="#ffffff" stroke-width="1"/>
-        <circle cx="40" cy="0" r="3" fill="#ec4899"/>
+        <!-- Seamless Fusion Glow Bridge from Dynamic Island to Orb -->
+        <ellipse cx="99" cy="31" rx="20" ry="6.5" fill="#7dd3fc" opacity=".45" filter="url(#blurMed)"/>
+        <ellipse cx="99" cy="33" rx="11" ry="4.5" fill="#d8b4fe" opacity=".42" filter="url(#blurTight)"/>
+
+        <!-- Top Native Dynamic Island -->
+        <g transform="translate(67 10)">
+          <rect width="64" height="16" rx="8" fill="#10131e" stroke="url(#islandRim)" stroke-width="1"/>
+          <path d="M10 1.4H54" stroke="#ffffff" stroke-opacity=".24" stroke-width=".7" stroke-linecap="round"/>
+          <!-- Left subtle voice equalizer shimmer -->
+          <g transform="translate(10 5.5)" fill="url(#islandRim)" opacity=".92">
+            <rect x="0" y="1.5" width="1.6" height="2.5" rx=".8"/>
+            <rect x="3" y="0" width="1.6" height="5" rx=".8"/>
+            <rect x="6" y="1" width="1.6" height="3.2" rx=".8"/>
+            <rect x="9" y="1.8" width="1.6" height="1.8" rx=".8"/>
+          </g>
+          <!-- Right front-camera optical lens -->
+          <circle cx="53.5" cy="8" r="2.8" fill="#1c2747" stroke="#7d95cc" stroke-opacity=".50" stroke-width=".7"/>
+          <circle cx="52.8" cy="7.2" r=".8" fill="#bfd8ff" fill-opacity=".75"/>
+        </g>
+
+        <!-- Center 3D Multi-Color Optical Silk Sphere (Luminous Light Crystal) -->
+        <g>
+          <!-- Soft Chromatic Drop Light Pool (No muddy grey shadow!) -->
+          <ellipse cx="99" cy="72" rx="30" ry="24" fill="#a8b8f8" opacity=".26" filter="url(#blurSoft)"/>
+          <ellipse cx="99" cy="89" rx="22" ry="6" fill="#ffffff" opacity=".88" filter="url(#blurTight)"/>
+
+          <!-- Sphere Base & Internal Layered Optical Silk Petals -->
+          <circle cx="99" cy="63" r="27" fill="url(#sphereBase)"/>
+          <g clip-path="url(#orbClip)">
+            <!-- Soft luminous color lobes -->
+            <ellipse cx="86" cy="54" rx="22" ry="18" fill="url(#silkCyan)" opacity=".74" filter="url(#blurMed)"/>
+            <ellipse cx="110" cy="58" rx="20" ry="20" fill="url(#silkViolet)" opacity=".70" filter="url(#blurMed)"/>
+            <ellipse cx="107" cy="74" rx="21" ry="15" fill="url(#silkRose)" opacity=".74" filter="url(#blurMed)"/>
+
+            <!-- Interweaving 3D optical silk folds -->
+            <path d="M68 66 C80 42, 102 45, 114 60 C121 69, 127 65, 130 57 C124 77, 104 82, 90 71 C80 63, 74 72, 68 66 Z" fill="url(#silkWaveA)" opacity=".64" filter="url(#blurTight)"/>
+            <path d="M70 55 C86 76, 108 77, 128 54 C120 42, 102 53, 92 61 C83 68, 76 61, 70 55 Z" fill="url(#silkWaveB)" opacity=".60" filter="url(#blurTight)"/>
+
+            <!-- Crisp white silk edge filaments -->
+            <path d="M73 61 C85 45, 105 79, 125 58" fill="none" stroke="#ffffff" stroke-opacity=".90" stroke-width="1.2"/>
+            <path d="M75 68 C92 78, 108 46, 123 64" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="1"/>
+
+            <!-- Upper crystal meniscus specular & bottom pure-white caustic pool -->
+            <ellipse cx="95" cy="46" rx="19" ry="11" fill="url(#topSpec)"/>
+            <ellipse cx="100" cy="83" rx="16" ry="7.5" fill="url(#bottomCaustic)"/>
+          </g>
+          <!-- Crystal Outer Rim -->
+          <circle cx="99" cy="63" r="27" fill="none" stroke="url(#sphereRim)" stroke-width="1.4"/>
+        </g>
+
+        <!-- Bottom Frosted Liquid Glass Multi-Agent Quick-Switch Capsule -->
+        <g transform="translate(12 103)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+          <rect width="174" height="26" rx="13" fill="url(#dockGlass)" stroke="#ccd5f0" stroke-width="1"/>
+          <path d="M16 1H158" stroke="#ffffff" stroke-opacity=".95" stroke-width=".9"/>
+
+          <!-- Segment 1: 小V -->
+          <circle cx="24" cy="13" r="2.6" fill="#3b82f6"/>
+          <text x="41" y="16" text-anchor="middle" font-size="8.5" font-weight="500" fill="#475569">小V</text>
+
+          <!-- Segment 2 (Active Frosted Pill): Gemini -->
+          <rect x="59" y="3" width="58" height="20" rx="10" fill="url(#dockActive)" stroke="#c7b8f5" stroke-width=".9"/>
+          <path d="M71 8.8 L72.1 11.7 L75 12.8 L72.1 13.9 L71 16.8 L69.9 13.9 L67 12.8 L69.9 11.7 Z" fill="#7c4dff"/>
+          <text x="95" y="16" text-anchor="middle" font-size="8.5" font-weight="600" fill="#3b267a">Gemini</text>
+
+          <!-- Segment 3: DeepSeek -->
+          <text x="145" y="16" text-anchor="middle" font-size="8.5" font-weight="500" fill="#475569">DeepSeek</text>
+        </g>
       </g>
+      <rect width="198" height="140" rx="16" fill="none" stroke="#d4cdf0" stroke-width="1"/>
     </g>
 
     <!-- Right Editorial Content -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
-      <text x="242" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#7446d9">ANDROID SYSTEM UI · AI INTERACTION</text>
+      <text x="242" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#7446d9">ANDROID SYSTEM UI · MULTI-AGENT</text>
       <text x="868" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">OriginOS5-AppleAI-Orb  ↗</text>
 
-      <text x="242" y="70" font-size="20" font-weight="700" fill="#0f172a">OriginOS 5 · AI 光球</text>
+      <text x="242" y="70" font-size="20" font-weight="700" fill="#0f172a">OriginOS 5 · Apple AI 灵动岛</text>
 
       <text x="242" y="96" font-size="13.5" fill="#334155">无损替换蓝心小V 唤醒动画，在灵动岛下方无缝展开 120Hz Q 弹 3D 液态玻璃光球。</text>
       <text x="242" y="118" font-size="13.5" fill="#52627a">长按在蓝心小V、Gemini 与 DeepSeek 间切换，并支持 AMOLED 熄屏柔光与防烧屏联动。</text>
