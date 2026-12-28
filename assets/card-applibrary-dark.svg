@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-label="OriginOS 5 · App 资源库">
+  <title>OriginOS 5 · App 资源库</title>
+  <defs>
+    <clipPath id="cardClip"><rect width="896" height="176" rx="22"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#131a2c"/>
+      <stop offset=".55" stop-color="#0f1422"/>
+      <stop offset="1" stop-color="#0b0f1a"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="14%" cy="50%" r="36%">
+      <stop stop-color="#4e80ff" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#7c5cff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#0f1422" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".26"/>
+      <stop offset=".35" stop-color="#87a6ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".10"/>
+    </linearGradient>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1d2742" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#111729" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="glassFolder" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#8ca9ff" stop-opacity=".07"/>
+    </linearGradient>
+    <linearGradient id="glassFolderActive" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#80c6ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#9c7dff" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="icBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62c2ff"/><stop offset="1" stop-color="#3568ff"/></linearGradient>
+    <linearGradient id="icViolet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b794ff"/><stop offset="1" stop-color="#6b4dff"/></linearGradient>
+    <linearGradient id="icMint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6bf0d4"/><stop offset="1" stop-color="#1ca898"/></linearGradient>
+    <linearGradient id="icRose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9ece"/><stop offset="1" stop-color="#e84f91"/></linearGradient>
+    <linearGradient id="icAmber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd080"/><stop offset="1" stop-color="#f2883c"/></linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="896" height="176" fill="url(#bg)"/>
+    <rect width="896" height="176" fill="url(#ambient)"/>
+    <!-- Subtle top glass highlight -->
+    <path d="M24 1H872" stroke="#ffffff" stroke-opacity=".22" stroke-width="1"/>
+
+    <!-- Left Artwork: iOS App Library Glass Clusters -->
+    <g transform="translate(20 18)">
+      <rect width="198" height="140" rx="16" fill="url(#stageBg)" stroke="#ffffff" stroke-opacity=".13" stroke-width="1"/>
+      <circle cx="66" cy="86" r="44" fill="#4f8cff" opacity=".20" filter="url(#softGlow)"/>
+      <circle cx="138" cy="78" r="36" fill="#a674ff" opacity=".16" filter="url(#softGlow)"/>
+
+      <!-- Top Search Capsule -->
+      <rect x="22" y="14" width="154" height="22" rx="11" fill="#ffffff" fill-opacity=".10" stroke="#ffffff" stroke-opacity=".22" stroke-width=".9"/>
+      <circle cx="36" cy="25" r="4" fill="none" stroke="#cddbff" stroke-width="1.35"/>
+      <path d="M39 28L42 31" stroke="#cddbff" stroke-width="1.35" stroke-linecap="round"/>
+      <rect x="49" y="22.5" width="54" height="5" rx="2.5" fill="#d9e5ff" fill-opacity=".42"/>
+
+      <!-- Left Highlighted App Folder (2x2 with nested micro 2x2) -->
+      <g transform="translate(22 46)">
+        <rect width="72" height="72" rx="18" fill="url(#glassFolderActive)" stroke="#c7dcff" stroke-opacity=".42" stroke-width="1.1"/>
+        <rect x="9" y="9" width="24" height="24" rx="7" fill="url(#icBlue)"/>
+        <rect x="39" y="9" width="24" height="24" rx="7" fill="url(#icViolet)"/>
+        <rect x="9" y="39" width="24" height="24" rx="7" fill="url(#icMint)"/>
+        <!-- Bottom-right 2x2 mini cluster -->
+        <rect x="39" y="39" width="10.5" height="10.5" rx="3.2" fill="url(#icRose)"/>
+        <rect x="52.5" y="39" width="10.5" height="10.5" rx="3.2" fill="url(#icAmber)"/>
+        <rect x="39" y="52.5" width="10.5" height="10.5" rx="3.2" fill="#89a8ff"/>
+        <rect x="52.5" y="52.5" width="10.5" height="10.5" rx="3.2" fill="#c7b5ff"/>
+      </g>
+
+      <!-- Right Secondary App Folder -->
+      <g transform="translate(104 46)">
+        <rect width="72" height="72" rx="18" fill="url(#glassFolder)" stroke="#ffffff" stroke-opacity=".18" stroke-width="1"/>
+        <rect x="9" y="9" width="24" height="24" rx="7" fill="url(#icRose)" opacity=".88"/>
+        <rect x="39" y="9" width="24" height="24" rx="7" fill="url(#icAmber)" opacity=".88"/>
+        <rect x="9" y="39" width="24" height="24" rx="7" fill="url(#icBlue)" opacity=".82"/>
+        <rect x="39" y="39" width="10.5" height="10.5" rx="3.2" fill="#7be5d6" opacity=".88"/>
+        <rect x="52.5" y="39" width="10.5" height="10.5" rx="3.2" fill="#a5b8ff" opacity=".82"/>
+        <rect x="39" y="52.5" width="10.5" height="10.5" rx="3.2" fill="#f3b6ff" opacity=".82"/>
+        <rect x="52.5" y="52.5" width="10.5" height="10.5" rx="3.2" fill="#ffffff" opacity=".40"/>
+      </g>
+
+      <!-- Subtle Page Indicator Dots -->
+      <circle cx="91" cy="129" r="2.2" fill="#ffffff" fill-opacity=".28"/>
+      <circle cx="99" cy="129" r="2.2" fill="#ffffff" fill-opacity=".28"/>
+      <rect x="105" y="126.8" width="10" height="4.4" rx="2.2" fill="#9bc2ff" fill-opacity=".85"/>
+    </g>
+
+    <!-- Right Editorial Content -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+      <text x="242" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#89b4ff">ANDROID SYSTEM UI · LSPOSED</text>
+      <text x="868" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7e90b3">OriginOS5-Apple-AppLibrary  ↗</text>
+
+      <text x="242" y="70" font-size="20" font-weight="700" fill="#f4f7ff">OriginOS 5 · App 资源库</text>
+
+      <text x="242" y="96" font-size="13.5" fill="#b7c4dd">桌面最右页原版 iOS 风格 App 资源库模块，支持 1:1 顺滑推进转场与顶部下拉即时搜索。</text>
+      <text x="242" y="118" font-size="13.5" fill="#95a6c7">逐图标共享元素临界阻尼弹簧展开，无重影无边框磨砂背景融入原生桌面。</text>
+
+      <!-- Frosted Tech Pills -->
+      <g transform="translate(242 134)">
+        <rect width="62" height="24" rx="12" fill="#7ca4ff" fill-opacity=".13" stroke="#9bbcff" stroke-opacity=".28" stroke-width="1"/>
+        <text x="31" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#d5e4ff">Kotlin</text>
+
+        <rect x="70" width="76" height="24" rx="12" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16" stroke-width="1"/>
+        <text x="108" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#cad6ee">LSPosed</text>
+
+        <rect x="154" width="88" height="24" rx="12" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".16" stroke-width="1"/>
+        <text x="198" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#cad6ee">Android 15</text>
+
+        <rect x="250" width="112" height="24" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".14" stroke-width="1"/>
+        <text x="306" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#b8c7e4">GlassSpring 动效</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="894.5" height="174.5" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+</svg>

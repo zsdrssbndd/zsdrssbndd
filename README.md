@@ -1,19 +1,57 @@
-![Xive · Android 与 Web 界面开发](./assets/xive.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/xive.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/xive-light.svg" />
+    <img alt="Xive · Android 与 Web 界面开发" src="./assets/xive.svg" width="100%" />
+  </picture>
+</p>
 
-你好，我是 **Xive**。我喜欢把声音做成看得见的交互。手机上，唤醒语音助手时，灵动岛会展开成一颗光球。在博客里，黑胶唱片旁的频谱会跟着音乐跳动。
+你好，我是 **Xive**。专注 **Android 系统界面交互与动效**（OriginOS / LSPosed）与 **液态玻璃 Web 体验**，喜欢把声音、光影和物理阻尼做成看得见的细节。手机上，唤醒语音助手时灵动岛会展开成一颗光球，桌面最右页也能滑出逐图标缩放的资源库；网页里，极透玻璃卡片旁，黑胶唱片与频谱会跟着音乐跳动。
 
-### [OriginOS 5 · AI 光球](https://github.com/zsdrssbndd/OriginOS5-AppleAI-Orb)
+**[xive.org 个人博客 ↗](https://xive.org/)**　·　**[AI 光球 WebGL 预览 ↗](https://github.com/zsdrssbndd/OriginOS5-AppleAI-Orb/blob/main/preview/index.html)**　·　**[全部公开仓库 ↗](https://github.com/zsdrssbndd?tab=repositories)**
 
-为 iQOO 9 做的系统界面模块。长按灵动岛就能在蓝心小 V、Gemini 和 DeepSeek 之间切换，熄屏后光环会变暗。
+### 精选项目
 
-`Kotlin`　`libxposed`　`Android 15`　·　[WebGL 预览源码](https://github.com/zsdrssbndd/OriginOS5-AppleAI-Orb/blob/main/preview/index.html)
+<p align="center">
+  <a href="https://github.com/zsdrssbndd/OriginOS5-Apple-AppLibrary">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-applibrary-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-applibrary-light.svg" />
+      <img alt="OriginOS 5 · App 资源库" src="./assets/card-applibrary-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-### [XIVE · 博客与云端音乐库](https://github.com/zsdrssbndd/xive-blog)
+<p align="center">
+  <a href="https://github.com/zsdrssbndd/OriginOS5-AppleAI-Orb">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aiorb-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-aiorb-light.svg" />
+      <img alt="OriginOS 5 · AI 光球" src="./assets/card-aiorb-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-把播放器放在页面右上角，读文章时也能听歌、看同步歌词。页面可以在浅色和深色之间切换。
+<p align="center">
+  <a href="https://github.com/zsdrssbndd/xive-blog">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-blog-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-blog-light.svg" />
+      <img alt="XIVE · 博客与云端音乐库" src="./assets/card-blog-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-`JavaScript`　`Cloudflare Pages`　`D1`　·　[访问 xive.org ↗](https://xive.org/)
+### 技术栈与关注领域
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="技术栈与关注领域" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
 
-**前端练习**　[用 Next.js、React 和 TypeScript 复刻博客首页](https://github.com/zsdrssbndd/-zsdrssbndd)
+<p align="center">
+  <sub>Liquid Glass · Spring Physics · Audio Spectrum — <a href="https://xive.org/">xive.org</a></sub>
+</p>

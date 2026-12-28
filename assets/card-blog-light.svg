@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-label="XIVE · 博客与云端音乐库">
+  <title>XIVE · 博客与云端音乐库</title>
+  <defs>
+    <clipPath id="cardClip"><rect width="896" height="176" rx="22"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#f6fbff"/>
+      <stop offset="1" stop-color="#f0f7fd"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="15%" cy="50%" r="36%">
+      <stop stop-color="#9fe6f8" stop-opacity=".34"/>
+      <stop offset=".55" stop-color="#ffd0e8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#f6fbff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#c3dfee"/>
+      <stop offset=".5" stop-color="#d2e2ee"/>
+      <stop offset="1" stop-color="#c3d9eb"/>
+    </linearGradient>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e9f6fc"/>
+      <stop offset="1" stop-color="#e5effa"/>
+    </linearGradient>
+    <linearGradient id="glassPane" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#edf6ff" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#3b82f6"/>
+      <stop offset=".5" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="vinylLabel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="896" height="176" fill="url(#bg)"/>
+    <rect width="896" height="176" fill="url(#ambient)"/>
+
+    <!-- Left Artwork: Liquid Glass Blog Sheet + Vinyl Dynamic Island Player -->
+    <g transform="translate(20 18)">
+      <rect width="198" height="140" rx="16" fill="url(#stageBg)" stroke="#c7dced" stroke-width="1"/>
+      <circle cx="142" cy="40" r="34" fill="#6ad8f5" opacity=".30" filter="url(#glow)"/>
+      <circle cx="66" cy="96" r="36" fill="#f7a8d4" opacity=".24" filter="url(#glow)"/>
+
+      <!-- Frosted Article Glass Sheet -->
+      <rect x="16" y="34" width="166" height="92" rx="13" fill="url(#glassPane)" stroke="#c7d9ec" stroke-width="1"/>
+
+      <!-- Editorial Article Lines inside Sheet -->
+      <rect x="28" y="48" width="44" height="5" rx="2.5" fill="#0ea5c6" fill-opacity=".75"/>
+      <rect x="28" y="61" width="96" height="7" rx="3.5" fill="#1e293b" fill-opacity=".80"/>
+      <rect x="28" y="76" width="136" height="4.5" rx="2.25" fill="#64748b" fill-opacity=".38"/>
+      <rect x="28" y="86" width="122" height="4.5" rx="2.25" fill="#64748b" fill-opacity=".28"/>
+      <!-- Synchronized LRC Lyric Bar -->
+      <rect x="28" y="102" width="142" height="14" rx="7" fill="#edf5fd" stroke="#c9dcf0" stroke-width=".8"/>
+      <circle cx="38" cy="109" r="2.2" fill="#0ea5c6"/>
+      <rect x="46" y="107" width="66" height="4" rx="2" fill="#334155" fill-opacity=".68"/>
+      <rect x="118" y="107" width="38" height="4" rx="2" fill="#94a3b8" fill-opacity=".42"/>
+
+      <!-- Floating Top-Right Vinyl Dynamic Island Player -->
+      <g transform="translate(92 12)">
+        <rect width="94" height="30" rx="15" fill="#ffffff" fill-opacity=".95" stroke="#b5d4ea" stroke-width="1.1"/>
+        <!-- Vinyl Disc -->
+        <g transform="translate(16 15)">
+          <circle r="10.5" fill="#1e2433" stroke="#94a3b8" stroke-opacity=".45" stroke-width=".8"/>
+          <circle r="7.5" fill="none" stroke="#ffffff" stroke-opacity=".20" stroke-width=".6"/>
+          <circle r="4.5" fill="url(#vinylLabel)"/>
+          <circle r="1.4" fill="#ffffff"/>
+        </g>
+        <!-- Real-Time Audio Spectrum Bars -->
+        <g transform="translate(36 8)" fill="url(#eqGrad)">
+          <rect x="0" y="6" width="3.2" height="8" rx="1.6"/>
+          <rect x="6" y="2" width="3.2" height="12" rx="1.6"/>
+          <rect x="12" y="4.5" width="3.2" height="9.5" rx="1.6"/>
+          <rect x="18" y="0" width="3.2" height="14" rx="1.6"/>
+          <rect x="24" y="3.5" width="3.2" height="10.5" rx="1.6"/>
+          <rect x="30" y="6.5" width="3.2" height="7.5" rx="1.6"/>
+          <rect x="36" y="4" width="3.2" height="10" rx="1.6"/>
+          <rect x="42" y="7.5" width="3.2" height="6.5" rx="1.6"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Right Editorial Content -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+      <text x="242" y="40" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#0b7fa3">LIQUID GLASS WEB · CLOUDFLARE EDGE</text>
+      <text x="868" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#64748b">xive-blog · xive.org  ↗</text>
+
+      <text x="242" y="70" font-size="20" font-weight="700" fill="#0f172a">XIVE · 博客与云端音乐库</text>
+
+      <text x="242" y="96" font-size="13.5" fill="#334155">极透液态玻璃个人博客与云端音乐库，右上角黑胶灵动岛播放器支持实时频谱跳动。</text>
+      <text x="242" y="118" font-size="13.5" fill="#52627a">读文章时同步欣赏 LRC 滚动歌词，支持云端文章管理与简约白 / 简约黑一键切换。</text>
+
+      <!-- Frosted Tech Pills -->
+      <g transform="translate(242 134)">
+        <rect width="84" height="24" rx="12" fill="#0ea5c6" fill-opacity=".10" stroke="#0ea5c6" stroke-opacity=".28" stroke-width="1"/>
+        <text x="42" y="16" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0a6f8c">JavaScript</text>
+
+        <rect x="92" width="122" height="24" rx="12" fill="#edf5fb" stroke="#c8ddec" stroke-width="1"/>
+        <text x="153" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#2f4d66">Cloudflare Pages</text>
+
+        <rect x="222" width="44" height="24" rx="12" fill="#edf5fb" stroke="#c8ddec" stroke-width="1"/>
+        <text x="244" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#2f4d66">D1</text>
+
+        <rect x="274" width="76" height="24" rx="12" fill="#f1f7fc" stroke="#d0e1ee" stroke-width="1"/>
+        <text x="312" y="16" text-anchor="middle" font-size="11.5" font-weight="500" fill="#3b5870">xive.org</text>
+      </g>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="894.5" height="174.5" rx="21.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+</svg>
